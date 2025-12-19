@@ -1,0 +1,25 @@
+body {
+    margin: 20px;
+}
+
+.profile {
+    width: 200px;
+    border: 1px solid #1a6f92;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 450px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #a0786a;
+    border-bottom: 5px solid #1a6f92;
+    border-top: 5px solid #1a6f92;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
